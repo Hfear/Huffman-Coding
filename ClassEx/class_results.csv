@@ -1,0 +1,2 @@
+FileType,File,Original (chars),Original (bits),Encoded (bits),Unique Chars,Avg H-code Len,% compressed,% saved
+DemoFile,DemoFile.txt,27,216,40,3,1.481,0.1852,0.8148
