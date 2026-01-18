@@ -1,0 +1,21 @@
+FileType,File,Original (bytes),Compressed (bytes),Unique Chars,Avg H-code Len,% compressed,% saved
+Numbers,300FibNums.txt,26835,12451,15,3.712,0.464,0.536
+Numbers,flavors_of_cacao.txt,126756,83279,80,5.256,0.657,0.343
+Numbers,NyZipCodes.txt,20145,12875,70,5.113,0.6391,0.3609
+Numbers,RandDNA.txt,10166,2860,5,2.251,0.2813,0.7187
+Numbers,synthetic_fraud_dataset.txt,868046,474480,51,4.373,0.5466,0.4534
+Random,AllRand.txt,10000,7454,62,5.963,0.7454,0.2546
+Random,Rand2.txt,10000,7453,62,5.962,0.7453,0.2547
+Random,Rand3.txt,10000,7455,62,5.964,0.7455,0.2545
+Random,Rand4.txt,10000,7455,62,5.964,0.7455,0.2545
+Random,RandHex.txt,10000,5001,16,4.001,0.5001,0.4999
+ShortStories,CrookedMan.txt,38537,21571,75,4.478,0.5597,0.4403
+ShortStories,DyingDetective.txt,31644,18104,73,4.577,0.5721,0.4279
+ShortStories,LastBow.txt,33291,19016,77,4.57,0.5712,0.4288
+ShortStories,Shoscombe.txt,33611,19156,73,4.559,0.5699,0.4301
+ShortStories,TheAdventureOfTheVeiledLodger.txt,24084,13570,71,4.508,0.5634,0.4366
+SourceCode,CarDataclass.txt,1694,1035,64,4.888,0.611,0.389
+SourceCode,CarDetailScreen.txt,14632,6445,76,3.524,0.4405,0.5595
+SourceCode,CarRepo.txt,4500,2571,71,4.571,0.5713,0.4287
+SourceCode,CarView.txt,1988,1099,52,4.423,0.5528,0.4472
+SourceCode,HomeScreen.txt,10179,5205,72,4.091,0.5113,0.4887

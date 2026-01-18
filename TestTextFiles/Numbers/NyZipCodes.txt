@@ -1,0 +1,385 @@
+ZIP Code
+Classification
+City	County	Area Code(s)
+Population
+% of Population
+12007	Standard	Alcove	Albany	518 / 838	260	0.00%
+12009	Standard	Altamont	Albany	518 / 838	7,874	0.04%
+12023	Standard	Berne	Albany	518 / 838	2,036	0.01%
+12041	Standard	Clarksville	Albany	518 / 838	425	0.00%
+12045 	P.O. Box	Coeymans	Albany	518 / 838	662	0.00%
+12046	Standard	Coeymans Hollow	Albany	518 / 838	646	0.00%
+12047	Standard	Cohoes	Albany	518 / 838	23,347	0.12%
+12054	Standard	Delmar	Albany	518 / 838	17,282	0.09%
+12055	Standard	Dormansville	Albany	518 / 838	0	0.00%
+12059	Standard	East Berne	Albany	518 / 838	1,482	0.01%
+12067	Standard	Feura Bush	Albany	518 / 838	1,513	0.01%
+12077	Standard	Glenmont	Albany	518 / 838	6,739	0.03%
+12084	Standard	Guilderland	Albany	518 / 838	4,658	0.02%
+12085	Standard	Guilderland Center	Albany	518 / 838	554	0.00%
+12107 	P.O. Box	Knox	Albany	518 / 838	0	0.00%
+12110	Standard	Latham	Albany	518 / 838	19,682	0.10%
+12120	Standard	Medusa	Albany	518 / 838	593	0.00%
+12128 	P.O. Box	Newtonville	Albany	518 / 838	0	0.00%
+12143	Standard	Ravena	Albany	518 / 838	4,903	0.02%
+12147	Standard	Rensselaerville	Albany	518 / 838	521	0.00%
+12158	Standard	Selkirk	Albany	518 / 838	6,373	0.03%
+12159	Standard	Slingerlands	Albany	518 / 838	8,524	0.04%
+12161 	P.O. Box	South Bethlehem	Albany	518 / 838	75	0.00%
+12183	Standard	Troy	Albany	518 / 838	2,934	0.01%
+12186	Standard	Voorheesville	Albany	518 / 838	6,485	0.03%
+12189	Standard	Watervliet	Albany	518 / 838	18,970	0.09%
+12193	Standard	Westerlo	Albany	518 / 838	1,934	0.01%
+12201 	P.O. Box	Albany	Albany	518 / 838	0	0.00%
+12202	Standard	Albany	Albany	518 / 838	10,257	0.05%
+12203	Standard	Albany	Albany	518 / 838	28,210	0.14%
+12204	Standard	Albany	Albany	518 / 838	7,818	0.04%
+12205	Standard	Albany	Albany	518 / 838	27,168	0.13%
+12206	Standard	Albany	Albany	518 / 838	17,219	0.09%
+12207	Standard	Albany	Albany	518 / 838	2,399	0.01%
+12208	Standard	Albany	Albany	518 / 838	22,118	0.11%
+12209	Standard	Albany	Albany	518 / 838	10,231	0.05%
+12210	Standard	Albany	Albany	518 / 838	10,559	0.05%
+12211	Standard	Albany	Albany	518 / 838	13,532	0.07%
+12212 	P.O. Box	Albany	Albany	518 / 838	0	0.00%
+12214 	Unique	Albany	Albany	518 / 838	0	0.00%
+12220 	P.O. Box	Albany	Albany	518 / 838	0	0.00%
+12222 	Unique	Albany	Albany	518 / 838	6,149	0.03%
+12223	Standard	Albany	Albany	518 / 838	0	0.00%
+12224 	P.O. Box	Albany	Albany	518 / 838	0	0.00%
+12225 	P.O. Box	Albany	Albany	518 / 838	0	0.00%
+12226	Standard	Albany	Albany	518 / 838	20	0.00%
+12227 	Unique	Albany	Albany	518 / 838	0	0.00%
+12228 	Unique	Albany	Albany	518 / 838	0	0.00%
+12229 	Unique	Albany	Albany	518 / 838	0	0.00%
+12230 	Unique	Albany	Albany	518 / 838	0	0.00%
+12231 	Unique	Albany	Albany	518 / 838	0	0.00%
+12232 	Unique	Albany	Albany	518 / 838	0	0.00%
+12233 	Unique	Albany	Albany	518 / 838	0	0.00%
+12234 	Unique	Albany	Albany	518 / 838	0	0.00%
+12235 	Unique	Albany	Albany	518 / 838	0	0.00%
+12236 	Unique	Albany	Albany	518 / 838	0	0.00%
+12237 	Unique	Albany	Albany	518 / 838	0	0.00%
+12238 	Unique	Albany	Albany	518 / 838	0	0.00%
+12239 	Unique	Albany	Albany	518 / 838	0	0.00%
+12240 	Unique	Albany	Albany	518 / 838	0	0.00%
+12241 	Unique	Albany	Albany	518 / 838	0	0.00%
+12242 	Unique	Albany	Albany	518 / 838	0	0.00%
+12243 	Unique	Albany	Albany	518 / 838	0	0.00%
+12244 	Unique	Albany	Albany	518 / 838	0	0.00%
+12245 	Unique	Albany	Albany	518 / 838	0	0.00%
+12246 	Unique	Albany	Albany	518 / 838	0	0.00%
+12247 	Unique	Albany	Albany	518 / 838	0	0.00%
+12248 	Unique	Albany	Albany	518 / 838	0	0.00%
+12249 	Unique	Albany	Albany	518 / 838	0	0.00%
+12250 	Unique	Albany	Albany	518 / 838	0	0.00%
+12255 	Unique	Albany	Albany	518 / 838	0	0.00%
+12257 	Unique	Albany	Albany	518 / 838	0	0.00%
+12260	Standard	Albany	Albany	518 / 838	0	0.00%
+12261 	Unique	Albany	Albany	518 / 838	0	0.00%
+12288 	Unique	Albany	Albany	518 / 838	0	0.00%
+12469	Standard	Preston Hollow	Albany	518 / 838	697	0.00%
+14029 	P.O. Box	Centerville	Allegany	585 / 624 / 716	72	0.00%
+14707 	P.O. Box	Allentown	Allegany	585	151	0.00%
+14708	Standard	Alma	Allegany	585	148	0.00%
+14709	Standard	Angelica	Allegany	585	1,423	0.01%
+14711	Standard	Belfast	Allegany	585	1,822	0.01%
+14714	Standard	Black Creek	Allegany	585 / 624 / 716	361	0.00%
+14715	Standard	Bolivar	Allegany	585	2,613	0.01%
+14717	Standard	Caneadea	Allegany	585 / 624 / 716	689	0.00%
+14721	Standard	Ceres	Allegany	585 / 624 / 716	177	0.00%
+14727	Standard	Cuba	Allegany	585 / 624 / 716	5,257	0.03%
+14735	Standard	Fillmore	Allegany	585	2,836	0.01%
+14739	Standard	Friendship	Allegany	585	2,853	0.01%
+14744	Standard	Houghton	Allegany	585 / 624 / 716	1,937	0.01%
+14745 	P.O. Box	Hume	Allegany	585	0	0.00%
+14754	Standard	Little Genesee	Allegany	585	721	0.00%
+14774 	P.O. Box	Richburg	Allegany	585	142	0.00%
+14777	Standard	Rushford	Allegany	585 / 624 / 716	509	0.00%
+14786 	P.O. Box	West Clarksville	Allegany	585	0	0.00%
+14802	Standard	Alfred	Allegany	607	4,016	0.02%
+14803	Standard	Alfred Station	Allegany	607	1,216	0.01%
+14804	Standard	Almond	Allegany	607	1,300	0.01%
+14806	Standard	Andover	Allegany	607	1,963	0.01%
+14813	Standard	Belmont	Allegany	585	2,307	0.01%
+14822	Standard	Canaseraga	Allegany	607	926	0.00%
+14880	Standard	Scio	Allegany	585	1,545	0.01%
+14884	Standard	Swain	Allegany	607	309	0.00%
+14895	Standard	Wellsville	Allegany	585	9,375	0.05%
+14897	Standard	Whitesville	Allegany	607	850	0.00%
+10451	Standard	Bronx	Bronx	718	51,536	0.26%
+10452	Standard	Bronx	Bronx	212 / 332 / 347 / 646 / 718 / 917 / 929	77,564	0.38%
+10453	Standard	Bronx	Bronx	718	81,951	0.41%
+10454	Standard	Bronx	Bronx	718	40,232	0.20%
+10455	Standard	Bronx	Bronx	718	43,804	0.22%
+10456	Standard	Bronx	Bronx	212 / 332 / 347 / 646 / 718 / 917 / 929	93,412	0.46%
+10457	Standard	Bronx	Bronx	212 / 332 / 347 / 646 / 718 / 917 / 929	77,488	0.38%
+10458	Standard	Bronx	Bronx	718	81,299	0.40%
+10459	Standard	Bronx	Bronx	718	50,984	0.25%
+10460	Standard	Bronx	Bronx	212 / 332 / 347 / 646 / 718 / 917 / 929	62,625	0.31%
+10461	Standard	Bronx	Bronx	332 / 347 / 718 / 917 / 929	54,901	0.27%
+10462	Standard	Bronx	Bronx	332 / 347 / 718 / 917 / 929	84,655	0.42%
+10463	Standard	Bronx	Bronx	332 / 646 / 718 / 917 / 929	71,301	0.35%
+10464	Standard	Bronx	Bronx	718	4,592	0.02%
+10465	Standard	Bronx	Bronx	332 / 347 / 718 / 917	45,799	0.23%
+10466	Standard	Bronx	Bronx	332 / 347 / 718 / 917 / 929	70,420	0.35%
+10467	Standard	Bronx	Bronx	347 / 718 / 929	103,660	0.51%
+10468	Standard	Bronx	Bronx	332 / 646 / 718 / 917 / 929	78,238	0.39%
+10469	Standard	Bronx	Bronx	332 / 347 / 718 / 917 / 929	71,571	0.35%
+10470	Standard	Bronx	Bronx	332 / 347 / 718 / 917 / 929	16,686	0.08%
+10471	Standard	Bronx	Bronx	332 / 646 / 718 / 917 / 929	25,121	0.12%
+10472	Standard	Bronx	Bronx	718	72,245	0.36%
+10473	Standard	Bronx	Bronx	332 / 347 / 718 / 917 / 929	62,692	0.31%
+10474	Standard	Bronx	Bronx	718	12,013	0.06%
+10475	Standard	Bronx	Bronx	332 / 347 / 718 / 917 / 929	42,609	0.21%
+13737 	P.O. Box	Bible School Park	Broome	607	0	0.00%
+13744	Standard	Castle Creek	Broome	607	1,086	0.01%
+13745 	P.O. Box	Chenango Bridge	Broome	607	0	0.00%
+13746	Standard	Chenango Forks	Broome	607	2,678	0.01%
+13748	Standard	Conklin	Broome	607	3,579	0.02%
+13749 	P.O. Box	Corbettsville	Broome	607	0	0.00%
+13754	Standard	Deposit	Broome	607	2,912	0.01%
+13760	Standard	Endicott	Broome	607	44,153	0.22%
+13761 	P.O. Box	Endicott	Broome	607	0	0.00%
+13762 	P.O. Box	Endwell	Broome	607	0	0.00%
+13763 	P.O. Box	Endicott	Broome	607	0	0.00%
+13777	Standard	Glen Aubrey	Broome	607	768	0.00%
+13787	Standard	Harpursville	Broome	607	3,359	0.02%
+13790	Standard	Johnson City	Broome	607	18,478	0.09%
+13794 	P.O. Box	Killawog	Broome	607	0	0.00%
+13795	Standard	Kirkwood	Broome	607	3,617	0.02%
+13797	Standard	Lisle	Broome	607	2,130	0.01%
+13802	Standard	Maine	Broome	607	692	0.00%
+13813	Standard	Nineveh	Broome	607	814	0.00%
+13826	Standard	Ouaquaga	Broome	607	117	0.00%
+13833	Standard	Port Crane	Broome	607	4,004	0.02%
+13848 	P.O. Box	Tunnel	Broome	607	0	0.00%
+13850	Standard	Vestal	Broome	607	22,135	0.11%
+13851 	P.O. Box	Vestal	Broome	607	0	0.00%
+13862	Standard	Whitney Point	Broome	607	3,960	0.02%
+13865	Standard	Windsor	Broome	607	5,754	0.03%
+13901	Standard	Binghamton	Broome	607	20,548	0.10%
+13902 	P.O. Box	Binghamton	Broome	607	7,260	0.04%
+13903	Standard	Binghamton	Broome	607	18,140	0.09%
+13904	Standard	Binghamton	Broome	607	9,236	0.05%
+13905	Standard	Binghamton	Broome	607	27,672	0.14%
+14041	Standard	Dayton	Cattaraugus	624 / 716	154	0.00%
+14042	Standard	Delevan	Cattaraugus	624 / 716	3,891	0.02%
+14060	Standard	Farmersville Station	Cattaraugus	624 / 716	394	0.00%
+14065	Standard	Freedom	Cattaraugus	624 / 716	1,799	0.01%
+14070	Standard	Gowanda	Cattaraugus	624 / 716	5,093	0.03%
+14101	Standard	Machias	Cattaraugus	624 / 716	1,853	0.01%
+14129	Standard	Perrysburg	Cattaraugus	624 / 716	1,638	0.01%
+14133 	P.O. Box	Sandusky	Cattaraugus	624 / 716	0	0.00%
+14138	Standard	South Dayton	Cattaraugus	624 / 716	1,841	0.01%
+14168 	P.O. Box	Versailles	Cattaraugus	624 / 716	60	0.00%
+14171	Standard	West Valley	Cattaraugus	624 / 716	1,852	0.01%
+14173 	P.O. Box	Yorkshire	Cattaraugus	624 / 716	386	0.00%
+14706	Standard	Allegany	Cattaraugus	585 / 624 / 716	5,910	0.03%
+14719	Standard	Cattaraugus	Cattaraugus	624 / 716	3,449	0.02%
+14726	Standard	Conewango Valley	Cattaraugus	624 / 716	2,016	0.01%
+14729	Standard	East Otto	Cattaraugus	624 / 716	763	0.00%
+14730 	P.O. Box	East Randolph	Cattaraugus	624 / 716	0	0.00%
+14731	Standard	Ellicottville	Cattaraugus	624 / 716	1,269	0.01%
+14737	Standard	Franklinville	Cattaraugus	585 / 624 / 716	4,101	0.02%
+14741	Standard	Great Valley	Cattaraugus	624 / 716	1,881	0.01%
+14743	Standard	Hinsdale	Cattaraugus	624 / 716	1,584	0.01%
+14748	Standard	Kill Buck	Cattaraugus	624 / 716	659	0.00%
+14751 	P.O. Box	Leon	Cattaraugus	624 / 716	0	0.00%
+14753	Standard	Limestone	Cattaraugus	624 / 716	1,067	0.01%
+14755	Standard	Little Valley	Cattaraugus	624 / 716	2,855	0.01%
+14760	Standard	Olean	Cattaraugus	585 / 624 / 716	18,031	0.09%
+14766 	P.O. Box	Otto	Cattaraugus	624 / 716	0	0.00%
+14770	Standard	Portville	Cattaraugus	585 / 624 / 716	2,747	0.01%
+14772	Standard	Randolph	Cattaraugus	624 / 716	4,141	0.02%
+14778 	P.O. Box	Saint Bonaventure	Cattaraugus	585 / 624 / 716	1,352	0.01%
+14779	Standard	Salamanca	Cattaraugus	624 / 716	7,191	0.04%
+14783 	P.O. Box	Steamburg	Cattaraugus	624 / 716	352	0.00%
+14788 	P.O. Box	Westons Mills	Cattaraugus	585 / 624 / 716	217	0.00%
+13021	Standard	Auburn	Cayuga	315 / 680	38,479	0.19%
+13022 	P.O. Box	Auburn	Cayuga	315 / 680	0	0.00%
+13024 	Unique	Auburn	Cayuga	315 / 680	1,122	0.01%
+13026	Standard	Aurora	Cayuga	315 / 680	1,523	0.01%
+13033	Standard	Cato	Cayuga	680 / 315	3,763	0.02%
+13034	Standard	Cayuga	Cayuga	315 / 680	1,836	0.01%
+13064 	P.O. Box	Fair Haven	Cayuga	315 / 680	0	0.00%
+13071	Standard	Genoa	Cayuga	315 / 680	953	0.00%
+13081	Standard	King Ferry	Cayuga	315 / 680	1,058	0.01%
+13092	Standard	Locke	Cayuga	315 / 680	2,655	0.01%
+13111	Standard	Martville	Cayuga	315 / 680	1,609	0.01%
+13113 	P.O. Box	Meridian	Cayuga	680 / 315	77	0.00%
+13117 	P.O. Box	Montezuma	Cayuga	315 / 680	197	0.00%
+13118	Standard	Moravia	Cayuga	315 / 680	5,849	0.03%
+13139 	P.O. Box	Poplar Ridge	Cayuga	315 / 680	0	0.00%
+13140	Standard	Port Byron	Cayuga	315 / 680	4,044	0.02%
+13147	Standard	Scipio Center	Cayuga	315 / 680	1,213	0.01%
+13156	Standard	Sterling	Cayuga	315 / 680	2,231	0.01%
+13160	Standard	Union Springs	Cayuga	315 / 680	1,942	0.01%
+13166	Standard	Weedsport	Cayuga	315 / 680	5,398	0.03%
+14048	Standard	Dunkirk	Chautauqua	624 / 716	15,062	0.07%
+14062	Standard	Forestville	Chautauqua	624 / 716	3,375	0.02%
+14063	Standard	Fredonia	Chautauqua	624 / 716	13,028	0.06%
+14081	Standard	Irving	Chautauqua	624 / 716	2,983	0.01%
+14135 	P.O. Box	Sheridan	Chautauqua	624 / 716	78	0.00%
+14136	Standard	Silver Creek	Chautauqua	624 / 716	5,029	0.02%
+14166 	P.O. Box	Van Buren Point	Chautauqua	624 / 716	36	0.00%
+14701	Standard	Jamestown	Chautauqua	624 / 716	38,428	0.19%
+14702 	P.O. Box	Jamestown	Chautauqua	624 / 716	0	0.00%
+14710	Standard	Ashville	Chautauqua	624 / 716	3,367	0.02%
+14712	Standard	Bemus Point	Chautauqua	624 / 716	3,242	0.02%
+14716	Standard	Brocton	Chautauqua	624 / 716	2,638	0.01%
+14718	Standard	Cassadaga	Chautauqua	624 / 716	1,845	0.01%
+14720 	P.O. Box	Celoron	Chautauqua	624 / 716	633	0.00%
+14722 	P.O. Box	Chautauqua	Chautauqua	624 / 716	194	0.00%
+14723	Standard	Cherry Creek	Chautauqua	624 / 716	1,222	0.01%
+14724	Standard	Clymer	Chautauqua	624 / 716	2,595	0.01%
+14728	Standard	Dewittville	Chautauqua	624 / 716	937	0.00%
+14732 	P.O. Box	Ellington	Chautauqua	624 / 716	56	0.00%
+14733	Standard	Falconer	Chautauqua	624 / 716	3,663	0.02%
+14736	Standard	Findley Lake	Chautauqua	624 / 716	271	0.00%
+14738	Standard	Frewsburg	Chautauqua	624 / 716	3,561	0.02%
+14740	Standard	Gerry	Chautauqua	624 / 716	1,301	0.01%
+14742 	P.O. Box	Greenhurst	Chautauqua	624 / 716	119	0.00%
+14747	Standard	Kennedy	Chautauqua	624 / 716	2,197	0.01%
+14750	Standard	Lakewood	Chautauqua	624 / 716	4,673	0.02%
+14752 	P.O. Box	Lily Dale	Chautauqua	624 / 716	168	0.00%
+14756 	P.O. Box	Maple Springs	Chautauqua	624 / 716	43	0.00%
+14757	Standard	Mayville	Chautauqua	624 / 716	3,072	0.02%
+14758 	P.O. Box	Niobe	Chautauqua	624 / 716	0	0.00%
+14767	Standard	Panama	Chautauqua	624 / 716	2,171	0.01%
+14769	Standard	Portland	Chautauqua	624 / 716	948	0.00%
+14775	Standard	Ripley	Chautauqua	624 / 716	2,402	0.01%
+14781	Standard	Sherman	Chautauqua	624 / 716	2,114	0.01%
+14782	Standard	Sinclairville	Chautauqua	624 / 716	2,236	0.01%
+14784	Standard	Stockton	Chautauqua	624 / 716	967	0.00%
+14785 	P.O. Box	Stow	Chautauqua	624 / 716	54	0.00%
+14787	Standard	Westfield	Chautauqua	624 / 716	4,825	0.02%
+14814	Standard	Big Flats	Chemung	607	1,938	0.01%
+14816	Standard	Breesport	Chemung	607	583	0.00%
+14825	Standard	Chemung	Chemung	607	763	0.00%
+14838	Standard	Erin	Chemung	607	1,820	0.01%
+14845	Standard	Horseheads	Chemung	607	20,628	0.10%
+14861	Standard	Lowman	Chemung	607	1,303	0.01%
+14864	Standard	Millport	Chemung	607	1,311	0.01%
+14871	Standard	Pine City	Chemung	607	4,025	0.02%
+14872	Standard	Pine Valley	Chemung	607	641	0.00%
+14889	Standard	Van Etten	Chemung	607	1,514	0.01%
+14894	Standard	Wellsburg	Chemung	607	1,716	0.01%
+14901	Standard	Elmira	Chemung	607	14,893	0.07%
+14902 	P.O. Box	Elmira	Chemung	607	0	0.00%
+14903	Standard	Elmira	Chemung	607	7,279	0.04%
+14904	Standard	Elmira	Chemung	607	15,102	0.07%
+14905	Standard	Elmira	Chemung	607	8,645	0.04%
+13124	Standard	North Pitcher	Chenango	315 / 680	91	0.00%
+13136	Standard	Pitcher	Chenango	315 / 680	409	0.00%
+13155	Standard	South Otselic	Chenango	315 / 680	605	0.00%
+13332	Standard	Earlville	Chenango	680 / 315	2,471	0.01%
+13411	Standard	New Berlin	Chenango	607	3,129	0.02%
+13460	Standard	Sherburne	Chenango	607	4,309	0.02%
+13464	Standard	Smyrna	Chenango	607	1,182	0.01%
+13730	Standard	Afton	Chenango	607	2,691	0.01%
+13733	Standard	Bainbridge	Chenango	607	4,809	0.02%
+13758 	P.O. Box	East Pharsalia	Chenango	607	0	0.00%
+13778	Standard	Greene	Chenango	607	5,495	0.03%
+13780	Standard	Guilford	Chenango	607	1,011	0.01%
+13801	Standard	Mc Donough	Chenango	607	1,284	0.01%
+13809	Standard	Mount Upton	Chenango	607	1,492	0.01%
+13814 	P.O. Box	North Norwich	Chenango	607	55	0.00%
+13815	Standard	Norwich	Chenango	607	13,063	0.06%
+13830	Standard	Oxford	Chenango	607	4,599	0.02%
+13832	Standard	Plymouth	Chenango	607	528	0.00%
+13841	Standard	Smithville Flats	Chenango	607	421	0.00%
+13843	Standard	South New Berlin	Chenango	607	1,849	0.01%
+13844	Standard	South Plymouth	Chenango	607	686	0.00%
+12901	Standard	Plattsburgh	Clinton	518 / 838	32,147	0.16%
+12903	Standard	Plattsburgh	Clinton	518 / 838	1,810	0.01%
+12910	Standard	Altona	Clinton	518 / 838	1,985	0.01%
+12911	Standard	Keeseville	Clinton	518 / 838	35	0.00%
+12912	Standard	Au Sable Forks	Clinton	518 / 838	1,964	0.01%
+12918	Standard	Cadyville	Clinton	518 / 838	2,424	0.01%
+12919	Standard	Champlain	Clinton	518 / 838	3,011	0.01%
+12921	Standard	Chazy	Clinton	518 / 838	2,270	0.01%
+12923	Standard	Churubusco	Clinton	518 / 838	523	0.00%
+12924	Standard	Keeseville	Clinton	518 / 838	148	0.00%
+12929 	P.O. Box	Dannemora	Clinton	518 / 838	3,292	0.02%
+12933 	P.O. Box	Ellenburg	Clinton	518 / 838	7	0.00%
+12934	Standard	Ellenburg Center	Clinton	518 / 838	1,106	0.01%
+12935	Standard	Ellenburg Depot	Clinton	518 / 838	1,491	0.01%
+12944	Standard	Keeseville	Clinton	518 / 838	4,088	0.02%
+12952	Standard	Lyon Mountain	Clinton	838 / 518	497	0.00%
+12955	Standard	Lyon Mountain	Clinton	838 / 518	371	0.00%
+12958	Standard	Mooers	Clinton	518 / 838	1,866	0.01%
+12959	Standard	Mooers Forks	Clinton	518 / 838	1,382	0.01%
+12962	Standard	Morrisonville	Clinton	518 / 838	5,463	0.03%
+12972	Standard	Peru	Clinton	518 / 838	6,212	0.03%
+12978	Standard	Redford	Clinton	518 / 838	323	0.00%
+12979	Standard	Rouses Point	Clinton	518 / 838	2,321	0.01%
+12981	Standard	Saranac	Clinton	518 / 838	2,215	0.01%
+12985	Standard	Schuyler Falls	Clinton	518 / 838	1,079	0.01%
+12992	Standard	West Chazy	Clinton	518 / 838	4,796	0.02%
+12017	Standard	Austerlitz	Columbia	518 / 838	358	0.00%
+12029	Standard	Canaan	Columbia	518 / 838	1,029	0.01%
+12037	Standard	Chatham	Columbia	518 / 838	3,895	0.02%
+12050 	P.O. Box	Columbiaville	Columbia	518 / 838	0	0.00%
+12060	Standard	East Chatham	Columbia	518 / 838	1,411	0.01%
+12075	Standard	Ghent	Columbia	518 / 838	3,135	0.02%
+12106	Standard	Kinderhook	Columbia	518 / 838	2,137	0.01%
+12115	Standard	Malden Bridge	Columbia	518 / 838	190	0.00%
+12125	Standard	New Lebanon	Columbia	838	1,478	0.01%
+12130	Standard	Niverville	Columbia	518 / 838	845	0.00%
+12132 	P.O. Box	North Chatham	Columbia	518 / 838	130	0.00%
+12136	Standard	Old Chatham	Columbia	518 / 838	927	0.00%
+12165	Standard	Spencertown	Columbia	518 / 838	146	0.00%
+12172 	P.O. Box	Stottville	Columbia	518 / 838	381	0.00%
+12173	Standard	Stuyvesant	Columbia	518 / 838	1,732	0.01%
+12174 	P.O. Box	Stuyvesant Falls	Columbia	518 / 838	260	0.00%
+12184	Standard	Valatie	Columbia	518 / 838	7,178	0.04%
+12195 	P.O. Box	West Lebanon	Columbia	838	97	0.00%
+12502	Standard	Ancram	Columbia	518 / 838	1,146	0.01%
+12503	Standard	Ancramdale	Columbia	518 / 838	675	0.00%
+12513	Standard	Claverack	Columbia	518 / 838	621	0.00%
+12516	Standard	Copake	Columbia	518 / 838	1,722	0.01%
+12517	Standard	Copake Falls	Columbia	518 / 838	430	0.00%
+12521	Standard	Craryville	Columbia	518 / 838	1,636	0.01%
+12523	Standard	Elizaville	Columbia	329 / 845	1,819	0.01%
+12526	Standard	Germantown	Columbia	838 / 518	3,687	0.02%
+12529	Standard	Hillsdale	Columbia	518 / 838	2,755	0.01%
+12530 	P.O. Box	Hollowville	Columbia	838	81	0.00%
+12534	Standard	Hudson	Columbia	518 / 838	17,539	0.09%
+12541 	P.O. Box	Livingston	Columbia	329 / 845	0	0.00%
+12544 	P.O. Box	Mellenville	Columbia	838	156	0.00%
+12565	Standard	Philmont	Columbia	838	1,402	0.01%
+13040	Standard	Cincinnatus	Cortland	607	2,507	0.01%
+13045	Standard	Cortland	Cortland	607	28,406	0.14%
+13056 	P.O. Box	East Homer	Cortland	607	0	0.00%
+13077	Standard	Homer	Cortland	607	6,446	0.03%
+13087 	P.O. Box	Little York	Cortland	607	183	0.00%
+13101	Standard	Mc Graw	Cortland	607	2,397	0.01%
+13141	Standard	Preble	Cortland	607	661	0.00%
+13158	Standard	Truxton	Cortland	680 / 607	1,397	0.01%
+13738 	P.O. Box	Blodgett Mills	Cortland	607	51	0.00%
+13784 	P.O. Box	Harford	Cortland	607	180	0.00%
+13803	Standard	Marathon	Cortland	607	4,208	0.02%
+13863	Standard	Willet	Cortland	607	527	0.00%
+12167	Standard	Stamford	Delaware	607	2,342	0.01%
+12406	Standard	Arkville	Delaware	329 / 845	740	0.00%
+12421	Standard	Denver	Delaware	329 / 845	334	0.00%
+12430	Standard	Fleischmanns	Delaware	329 / 845	999	0.00%
+12434	Standard	Grand Gorge	Delaware	518 / 607 / 838	622	0.00%
+12438 	P.O. Box	Halcottsville	Delaware	329 / 845	56	0.00%
+12455	Standard	Margaretville	Delaware	329 / 845	1,820	0.01%
+12459 	P.O. Box	New Kingston	Delaware	329 / 845	172	0.00%
+12474	Standard	Roxbury	Delaware	607	1,128	0.01%
+13731	Standard	Andes	Delaware	329 / 845	949	0.00%
+13739	Standard	Bloomville	Delaware	607	908	0.00%
+13740	Standard	Bovina Center	Delaware	607	531	0.00%
+13750	Standard	Davenport	Delaware	607	936	0.00%
+13751	Standard	Davenport Center	Delaware	607	190	0.00%
+13752	Standard	Delancey	Delaware	329 / 845	808	0.00%
+13753	Standard	Delhi	Delaware	607	5,619	0.03%
+13755	Standard	Downsville	Delaware	607	989	0.00%
+13756	Standard	East Branch	Delaware	607	475	0.00%
+13757	Standard	East Meredith	De
+
+
+Read more: https://www.zip-codes.com/state/ny.asp
