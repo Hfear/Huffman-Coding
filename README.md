@@ -6,7 +6,7 @@ A Python implementation of the Huffman coding algorithm for lossless text compre
 
 ##  Project Presentation
 
-[![Google Slides](https://img.shields.io/badge/Google%20Slides-View%20Presentation-FBBC04?style=for-the-badge&logo=googleslides&logoColor=white)](YOUR_GOOGLE_SLIDES_LINK_HERE)
+[![Google Slides](https://img.shields.io/badge/Google%20Slides-View%20Presentation-FBBC04?style=for-the-badge&logo=googleslides&logoColor=white)](https://docs.google.com/presentation/d/1twPIlmd2UA56rvQ2BP4i_dhYWefUtmY6kQgTz2rCHig/edit?usp=sharing)
 
 > *Click the badge above to view the full project presentation*
 
